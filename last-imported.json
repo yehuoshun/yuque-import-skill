@@ -13,11 +13,11 @@
     }
   },
   "https://github.com/aoaostar/legado": {
-    "commit": "5c3b240",
-    "book_id": 86176309,
-    "book_url": "https://www.yuque.com/yehuoshun/legado-5c3b240",
-    "imported_at": "2026-11-29T11:13:01+0800",
-    "note": "第 10 版重导（87483d9 → 5c3b240，上游 release HEAD 5c3b240dfbbe0611e2ddbc45b3c3bb50780720c0，2026-11-28 13:38 同步）。口径不变：解析单轨（硬规则 12），build.py 生成 00-前言 + 6 分类索引 + 08-解析/README+index.html+20 份 sources 解析 md = 31 节点（2 目录/29 文档），原件列上游直链 https://legado.aoaostar.com/sources/<file>。源取 codeload tarball → tmp/legado-5c3b240/legado-<sha>；LEGADO_SRC 必须带 legado- 前缀（否则 build.py 报 FileNotFoundError）。输出 29 文件 805,614 字节、零分片（最大 e29e19ee.json.md 50KB）。建库 create-book --name legado（5c3b240） --slug legado-5c3b240 --stack-id 57939054 → 库 86176309（分组「开源项目/文档移植」）。toc-md 导入 31 节点 0 失败 → 目录树 31 行 → TOC 31 节点结构核对 PASS。根级 TITLE 08-解析 第 6 次排到根级 DOC 之前 → appendNode sibling target=07-在线朗读引擎.md 归位（根级序 00/02/03/04/05/06/07 → 08-解析）。六查全绿：TOC 31==本地 31、全路径唯一 True、对账错位 0、幽灵 0（docs 29==TOC DOC 29）、29 篇逐篇回读 29/29 MATCH（API ?mode=markdown 返回 CRLF，归一 \\r\\n→\\n 后逐字符相等；index.html 按围栏剥壳比对，本地 CDN 图引用 0）。历史库全保留：87483d9=85942195、ff5b1704=85495180、e28dfcd9=85462005、be28711=85428962、55fe8bcc=85404234、1d383e2b=85318687、d32e745=85280919、09b11ac8=85183389、943a3a7=85069986。",
+    "commit": "71b1a2b3",
+    "book_id": 86178639,
+    "book_url": "https://www.yuque.com/yehuoshun/legado-71b1a2b3",
+    "imported_at": "2026-11-29T16:24:38+0800",
+    "note": "第 11 版重导（5c3b240 → 71b1a2b3，上游 release 分支 2026-11-29 12:45 的 Add sync changes；71b1a2b3 与 5c3b240 为 diverged：ahead 1 / behind 1，故整库重导、旧库 86176309 保留对账）。口径不变：解析单轨（硬规则 12），build.py 生成 00-前言 + 6 分类索引 + 08-解析/README+index.html+20 份 sources 解析 md = 31 节点（2 目录/29 文档），原件列上游直链 https://legado.aoaostar.com/sources/<file>。源取 codeload tarball https://codeload.github.com/aoaostar/legado/tar.gz/71b1a2b3 → tmp/legado-71b1a2b3/legado-71b1a2b3（47MB，sources 21 文件含 cache.lock）；LEGADO_SRC 必须带 legado- 前缀。输出 29 文件、零分片（最大 b778fe6b.json.md 307KB）。建库 create-book --name legado（71b1a2b3） --slug legado-71b1a2b3 --stack-id 57939054 → 库 86178639（分组「开源项目/文档移植」）。toc-md 导入 31 节点 0 失败 → 目录树 31 行/1232 字节 → 一次 PUT 0.8s → TOC 31 节点结构核对 PASS。根级 TITLE 08-解析 又排到根级 DOC 之前（本库第 7 次复现，属常态）→ appendNode action_mode=sibling node_uuid=TITLE target=07-在线朗读引擎.md 归位，根级序 00/02/03/04/05/06/07 → 08-解析。六查全绿：TOC 31==本地 31、全路径唯一 True、对账错位 0、幽灵 0（docs 29==TOC DOC 29）、29 篇逐篇回读 29/29 MATCH、异常 0、本地 CDN 图引用 0（README 4 处 shields.io 徽章外链、无需上传）。历史库全保留：5c3b240=86176309、87483d9=85942195、ff5b1704=85495180、e28dfcd9=85462005、be28711=85428962、55fe8bcc=85404234、1d383e2b=85318687、d32e745=85280919、09b11ac8=85183389、943a3a7=85069986、fd0ec7f9=84711589。",
     "books": {
       "root": 86176309
     }
