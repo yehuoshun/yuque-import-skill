@@ -1,17 +1,15 @@
 {
   "https://github.com/morluto/rea": {
-    "commit": "836cb8a01",
-    "book_id": 85967691,
-    "book_url": "https://www.yuque.com/yehuoshun/rea-836cb8a0",
-    "imported_at": "2026-11-23T13:34:31+0800",
-    "note": "第 9 版重导（df2d018b3 → 836cb8a01，HEAD 836cb8a01e1610844a710373e5a495864b476b2e，pushed 2026-11-23T03:31:43Z）。9293 文件/118.7MB（上版 7773/90.6MB）超 5000 节点上限 → 沿用**按顶层目录拆 6 库**口径（slug 全带 commit，描述互指）：root=85967691（rea-836cb8a0，TOC 279=63 目录+214 文档+2 分片：CHANGELOG.md 2 片、licenses/npm-runtime-notices.txt 2 片）、docs=85967692（rea-docs-836cb8a0，272=26+232+14，releases/6.8.0 5 片·6.9.0 6 片·6.10.0 6 片）、src=85967693（rea-src-836cb8a0，4962=240+4722，距上限仅 38，无分片）、tests=85967696（rea-tests-836cb8a0，3283=191+3092）、scripts=85967697（rea-scripts-836cb8a0，955=32+923）、website=85967698（rea-website-836cb8a0，183=54+110+19，19 个 locales messages.po 各 2 片）。取源仍走 codeload tarball（git clone 代理 exit 128=dead-end），clean 由 tmp\\rea-836cb8a\\build_clean.py 硬链接生成（9293 链接/0 拷贝）；建库走 v2 POST /users/yehuoshun/repos（账号无分组、book_stacks=0；public=0）。账本里第 8 版那 6 个 book_id（85493830/34/40/43/45/47）已全部 404（线上被 -r2 半重建库取代，items 远低于 TOC 数）→ 本轮另建干净 slug 库，旧库一个没动。**本轮首次整库真并发**：6 库各用独立 progress.json 同时跑，root 4m(11:43→11:47)、website 4m(→11:48)、docs 6m(→11:50)、scripts 14m(→11:58)、tests 52m(→12:36)、src 106m(11:43→13:30，中途 12:36:49→13:01 撞小时配额停等 24m)；0 失败，PUT 结构核对全 PASS：root 279 行/10728B/3.3s、docs 272/13035B/2.3s、src 4962/256577B/30.0s、tests 3283/178537B/19.5s、scripts 955/49108B/5.8s、website 183/6511B/1.7s。新细节：① 有 cookie（C:\\Users\\yehuoshun\\.yuque\\config.json）→ 5 个二进制 PNG 全部真传 CDN 并嵌 ![名](cdn) 引用（第 8 版无 cookie 留占位），SVG 按文本导入；② 验收口径更新：verify_all.py（TOC+幽灵+占位扫描，1.5s/请求限速）+ yuque_import_verify + yuque_toc_reconcile + yuque_verify_shards，**别用 yuque_verify_readback 跑全库**（scripts 923 篇 / src 4722 篇逐篇拉→输出爆炸+吃上千配额，且对分片文件拿整文件比单片会假报警 3xxx-4xxxx 行）；抽样回读 tests 6 篇 + src 8 篇剥围栏后逐字符一致；③ 并发红线仍是账号级 5000 请求/小时：11:43→13:31 两小时约 9900 请求，src+tests 合计在 12 点窗口撞 429 停等 24m 后 13:01 续跑。六查全绿：root 279 节点/幽灵 0/非图占位 0/图占位 1、docs 272/0/0/1、src 4962/0/0/0、tests 3283/0/0/0、scripts 955/0/0/0、website 183/0/0/3；分片逐字符相等（root 2 文件·docs 3 文件·website 19 文件）。历史库全保留（-r2 那批与更早 9ebbe67/d48e472fa 等均未动）。",
+    "commit": "76e319b80",
+    "book_id": 86149008,
+    "book_url": "https://www.yuque.com/yehuoshun/rea-76e319b8-r2",
+    "imported_at": "2026-11-29T10:43:53+08:00",
+    "note": "第 10 版重导（836cb8a01 → 76e319b80，HEAD 76e319b80fe207f05b6558053a8f66264680820d，提交 2026-11-28T07:32:43Z）。9875 文件 / 645 目录超 5000 节点上限 → 按路径拆 4 库（slug 全带 commit，四库描述互指整组 slug）：root=86149008（rea-76e319b8-r2，1668=176 目录+1492 文件，TOC 1703，24 文件→59 分片）、src=86148813（rea-src-76e319b8，3452=224+3228，无分片）、src/domain=86148818（rea-src-domain-76e319b8，1967=50+1917，无分片）、tests=86148856（rea-tests-76e319b8，3433=195+3238，无分片）。取源仍走 codeload tarball（git clone 代理 exit 128=dead-end），clean 由 tmp\\morluto-rea-import\\rea-76e319b8-*-clean 现场生成；根库 5 张本地图上传 CDN 并改写（其余三库 0 本地图引用），tests 2 个未引用 SVG（fixtures/inkscape before/after poster.svg）按二进制占位。验收：四库 yuque_import_verify 全 PASS（3228/3228、1917/1917、3238/3238、根 1492 单文档+59 分片）、check_ghosts 幽灵 0、toc_reconcile 错位 0、verify_shards 根库 24 分片逐字符回拼 PASS；readback 抽样 32 篇 31 MATCH（根库 1 篇 DIFF = docs/readme/README_ur-Latn.md 5 图 CDN 改写，正文其余逐字节一致）。r2 说明：首轮根库 86148808 导到 230 篇中断，重开时加 -r2，旧库 86148808 保留为失败中间态；-r2 后缀未统一（2026-11-29 老板拍板暂不管）。分库命名补进 SKILL.md 硬规则 9：层级 >1 用路径拼接（rea-src-domain）。",
     "books": {
-      "root": 85967691,
-      "docs": 85967692,
-      "src": 85967693,
-      "tests": 85967696,
-      "scripts": 85967697,
-      "website": 85967698
+      "root": 86149008,
+      "src": 86148813,
+      "src-domain": 86148818,
+      "tests": 86148856
     }
   },
   "https://github.com/aoaostar/legado": {
