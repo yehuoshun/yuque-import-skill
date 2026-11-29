@@ -74,11 +74,11 @@
     "note": "默认分支 master @ 48151e0（10-16 后 16 commit：STS2 模组 dotnet 模板仓库）。口径按硬规则 10/12：25 张模板占位图（card/power/relic/potion/charui/mod_image 等）无任何 md 引用 → 不上传不建占位节点，导入根目录删图+清空目录 → 94 节点（26 目录/68 文件），无超限分片。toc-md PUT 1.0s、结构核对 PASS、0 失败。六查全绿：TOC 94==本地、reconcile 错位 0、幽灵 0（docs 68==TOC DOC 68）、word_count 68/68 全 >0、回读 68/68（55 直接一致 + 13 篇空 JSON 仅代码围栏包裹差异，剥围栏逐字节一致）。move-stack 无 cookie（写侧风控，坑 68/69 同款）→ 分组待补 stack 57018723。历史：2c900a0=84639583（旧库全保留）。"
   },
   "https://github.com/swjybky/deepwrite": {
-    "commit": "7ec21070",
-    "book_id": 86146558,
-    "book_url": "deepwrite-7ec21070",
-    "imported_at": "2026-11-28T13:03:55+0800",
-    "note": "默认分支 main @ 7ec21070（prewarm lazy provider APIs in connection timeout test）。clean 4569 节点（386 目录/4183 文件），单库导入；图片无 cookie，按无 cookie 口径保留占位。toc-md PUT 完成，TOC 4569 节点、结构缺失 0、导入失败 0。验收：yuque_toc_reconcile TOC 节点 4569、错位 DOC 0；yuque_check_ghosts docs 4183、TOC DOC 4183、幽灵 0；yuque_import_verify 本地文件 4183、Yuque DOC 4183、单文档映射 4183、分片映射 0、缺失 0、分片序列 OK、路径唯一 True。全量逐篇回读未作为验收依据：大库会产生已知 Markdown 代码围栏差异并造成大量请求；结构、幽灵、映射与目录回读均已通过。"
+    "commit": "4ff704c3",
+    "book_id": 86177705,
+    "book_url": "deepwrite-4ff704c3",
+    "imported_at": "2026-11-29T15:55:02+08:00",
+    "note": "第 2 版全量重导（7ec21070 → 4ff704c3，HEAD 4ff704c3，v1.9.2）。上游 5 个提交全落在测试与配置：control 工具 Windows 路径/管道归一、3 个测试 Windows 安全化、release manifest 升 v1.9.2；代码零改动。prep 4569 节点（386 目录/4183 文件），按坑 100 口径处理图片：45 篇 md 改写 38 处引用、上传 34 张唯一图到 CDN（自写改写器同时吃 markdown 图语法三种写法，剥离 macOS 绝对路径），删 34 个图片文件 + 6 个空目录，留 4 张未被引用的图标作二进制占位节点；导入根 4530 节点（380 目录/4149 文件）。toc-md 一次 PUT 4529 行 / 243510 字节 27.7s，目录 380 / 文档 4149 / 跳过 0 / 失败 0，结构核对 PASS。验收：import_verify 本地文件 4149 / 语雀 DOC 4149 / 单文档映射 4149 / 分片 0 / 缺失 0 / 路径唯一 True = PASS；verify_shards 本地无分片文件跳过；toc_reconcile 4529 节点错位 0；check_ghosts 初始 1 个幽灵（293619784 与 TOC 的 293619810 同名同正文重复写，TOC 零引用）已删并回查 404，复检幽灵 0；逐篇回读用自写归一化版（剥代码围栏 + CRLF 归一，SOP 坑 101 口径）4149 篇：4145 篇逐字符相等、4 篇二进制占位跳过、差异 0 / 错误 0。官方 yuque_verify_readback.py 不剥围栏，对代码文件全量假报。"
   },
   "https://github.com/howie6879/owllook": {
     "commit": "b536578",
