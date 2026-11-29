@@ -13,11 +13,14 @@
     }
   },
   "https://github.com/aoaostar/legado": {
-    "commit": "87483d9",
-    "book_id": 85942195,
-    "book_url": "https://www.yuque.com/yehuoshun/legado-87483d9",
-    "imported_at": "2026-11-23T01:00:08+0800",
-    "note": "第 9 版重导（ff5b1704 → 87483d9，2026-11-22 04:13「Add sync changes」，release 分支；GitHub compare 对旧账本 commit 返回 diverged（ahead 1/behind 1）→ 只能整库重导，旧库 85495180 保留对账）。口径不变：解析单轨（硬规则 12），build.py 生成 6 分类索引 + 08-解析/README+index.html + 20 份 sources 解析 md = 31 节点（2 目录/29 文档）；原件列给上游直链 https://legado.aoaostar.com/sources/<file>。源取 codeload tarball 6.8MB → tmp/legado-87483d9/legado-release；sources 21 个文件 46.5MB（最大 b778fe6b.json 20.9MB）。跑 build.py 用环境变量 LEGADO_ROOT/LEGADO_SRC/LEGADO_OUT/LEGADO_COMMIT=87483d9；输出 29 文件 805,614 字节，无分片（最大 b778fe6b.json.md 307KB）。建库：create-book --name legado（87483d9） --slug legado-87483d9 --stack-id 57939054 → 库 85942195（分组「开源项目/文档移植」）。⚠️ 旧 SOP 写的分组 id 57018723 现已变成「AI / 大模型」（老板整理过分组），照抄会报 HTTP 400「找不到对应的知识库分组」；建库前必须先 GET /api/mine/book_stacks 查当前 id（开源项目/文档移植 = 57939054）。toc-md 全量 00:59:33~01:00:08（35s，进度 目录2/文档23/失败0）→ 目录树 31 行 1232B PUT 0.7s → TOC 31 节点、结构缺失 0、结构核对 PASS。根级 TITLE 08-解析 又排到根级 DOC 之前（第 5 次复现）→ 一发 PUT /toc {action:appendNode, action_mode:sibling, node_uuid:08-解析, target_uuid:07-在线朗读引擎.md} 归位成功（回读根级序 00/02/03/04/05/06/07 然后 08-解析）。六查全绿：TOC 31==本地 31、全路径唯一 True、对账错位 0、幽灵 0（docs 29==TOC DOC 29）、29 篇逐篇回读 28 ✅ + index.html 1 处 `html 围栏差异（已知）、异常 0；本地 CDN 图引用 0（4 处图全是 img.shields.io 外链徽章，无需上传）。库 85942195。历史库全保留：ff5b1704=85495180、e28dfcd9=85462005、be28711=85428962、55fe8bcc=85404234、1d383e2b=85318687、d32e745=85280919、09b11ac8=85183389、943a3a7=85069986。"
+    "commit": "5c3b240",
+    "book_id": 86176309,
+    "book_url": "https://www.yuque.com/yehuoshun/legado-5c3b240",
+    "imported_at": "2026-11-29T11:13:01+0800",
+    "note": "第 10 版重导（87483d9 → 5c3b240，上游 release HEAD 5c3b240dfbbe0611e2ddbc45b3c3bb50780720c0，2026-11-28 13:38 同步）。口径不变：解析单轨（硬规则 12），build.py 生成 00-前言 + 6 分类索引 + 08-解析/README+index.html+20 份 sources 解析 md = 31 节点（2 目录/29 文档），原件列上游直链 https://legado.aoaostar.com/sources/<file>。源取 codeload tarball → tmp/legado-5c3b240/legado-<sha>；LEGADO_SRC 必须带 legado- 前缀（否则 build.py 报 FileNotFoundError）。输出 29 文件 805,614 字节、零分片（最大 e29e19ee.json.md 50KB）。建库 create-book --name legado（5c3b240） --slug legado-5c3b240 --stack-id 57939054 → 库 86176309（分组「开源项目/文档移植」）。toc-md 导入 31 节点 0 失败 → 目录树 31 行 → TOC 31 节点结构核对 PASS。根级 TITLE 08-解析 第 6 次排到根级 DOC 之前 → appendNode sibling target=07-在线朗读引擎.md 归位（根级序 00/02/03/04/05/06/07 → 08-解析）。六查全绿：TOC 31==本地 31、全路径唯一 True、对账错位 0、幽灵 0（docs 29==TOC DOC 29）、29 篇逐篇回读 29/29 MATCH（API ?mode=markdown 返回 CRLF，归一 \\r\\n→\\n 后逐字符相等；index.html 按围栏剥壳比对，本地 CDN 图引用 0）。历史库全保留：87483d9=85942195、ff5b1704=85495180、e28dfcd9=85462005、be28711=85428962、55fe8bcc=85404234、1d383e2b=85318687、d32e745=85280919、09b11ac8=85183389、943a3a7=85069986。",
+    "books": {
+      "root": 86176309
+    }
   },
   "https://github.com/kuuhaku1314/kairisei-ma-ch": {
     "commit": "d1a202e",
